@@ -1,14 +1,21 @@
 {
  "mode": "PAPER TRADING - virtual money only",
- "generated_utc": "2026-11-28 23:46:22",
+ "generated_utc": "2026-11-29 00:00:39",
  "last_tick": {
-  "time_utc": "2026-11-28 23:46:22",
+  "time_utc": "2026-11-29 00:00:39",
   "status": "ok",
-  "btc_price": "59366.31",
+  "btc_price": "59357.89",
   "source": "binance_vision",
   "note": ""
  },
  "recent_ticks": [
+  {
+   "time_utc": "2026-11-29 00:00:39",
+   "status": "ok",
+   "btc_price": "59357.89",
+   "source": "binance_vision",
+   "note": ""
+  },
   {
    "time_utc": "2026-11-28 23:46:22",
    "status": "ok",
@@ -85,18 +92,11 @@
    "btc_price": "59305.46",
    "source": "binance_vision",
    "note": ""
-  },
-  {
-   "time_utc": "2026-11-28 21:10:15",
-   "status": "ok",
-   "btc_price": "59309.3",
-   "source": "binance_vision",
-   "note": ""
   }
  ],
  "ticks_ok_24h": 96,
  "ticks_24h": 96,
- "btc_price": 59366.31,
+ "btc_price": 59357.89,
  "price_source": "binance_vision",
  "inr_per_usdt": 94.86,
  "meta": {
@@ -115,7 +115,7 @@
  },
  "timeframe": "1h",
  "health": {
-  "last_ok_tick_utc": "2026-11-28 23:46:22",
+  "last_ok_tick_utc": "2026-11-29 00:00:39",
   "consecutive_failures": 0,
   "minutes_since_ok": 0.0,
   "last_status": "ok",
@@ -149,13 +149,13 @@
    "trades": 0,
    "last_trade": null,
    "last_action": {
-    "time": "2026-11-28 23:00:00",
+    "time": "2026-11-29 00:00:00",
     "action": "WAIT",
-    "price": 59417.5,
-    "reason": "ema20=59539.0 ema100=60157.0 trend=60652.0",
-    "plain": "Waiting. The 20h average ($59,539) is below the 100h average ($60,157). Buys when it crosses above, if price is over the 200h trend ($60,652)."
+    "price": 59373.34,
+    "reason": "ema20=59524.0 ema100=60142.0 trend=60650.0",
+    "plain": "Waiting. The 20h average ($59,524) is below the 100h average ($60,142). Buys when it crosses above, if price is over the 200h trend ($60,650)."
    },
-   "decisions": 663,
+   "decisions": 664,
    "metrics": {
     "profit_factor": 0.0,
     "profit_factor_inf": false,
@@ -174,8 +174,8 @@
    "tf": "1h",
    "group": "v1",
    "badge": null,
-   "hold_same_window_pct": -2.846115866979204,
-   "excess_vs_hold_pct": 2.846115866979204
+   "hold_same_window_pct": -3.0940383935548543,
+   "excess_vs_hold_pct": 3.0940383935548543
   },
   {
    "id": "rsi_meanrev",
@@ -203,13 +203,13 @@
    "trades": 0,
    "last_trade": null,
    "last_action": {
-    "time": "2026-11-28 23:00:00",
+    "time": "2026-11-29 00:00:00",
     "action": "WAIT",
-    "price": 59417.5,
-    "reason": "rsi=43.1 trend=60652.0",
-    "plain": "Waiting for a dip. RSI is 43; it buys when RSI falls below 35."
+    "price": 59373.34,
+    "reason": "rsi=42.0 trend=60650.0",
+    "plain": "Waiting for a dip. RSI is 42; it buys when RSI falls below 35."
    },
-   "decisions": 663,
+   "decisions": 664,
    "metrics": {
     "profit_factor": 0.0,
     "profit_factor_inf": false,
@@ -228,8 +228,8 @@
    "tf": "1h",
    "group": "v1",
    "badge": null,
-   "hold_same_window_pct": -2.846115866979204,
-   "excess_vs_hold_pct": 2.846115866979204
+   "hold_same_window_pct": -3.0940383935548543,
+   "excess_vs_hold_pct": 3.0940383935548543
   },
   {
    "id": "donchian_breakout",
@@ -260,13 +260,13 @@
     "reason": "stop-loss hit (79712.88)"
    },
    "last_action": {
-    "time": "2026-11-28 23:00:00",
+    "time": "2026-11-29 00:00:00",
     "action": "WAIT",
-    "price": 59417.5,
+    "price": 59373.34,
     "reason": "hi100=62249.0 lo10=58935.0",
     "plain": "Waiting for a breakout above the 100h high ($62,249)."
    },
-   "decisions": 663,
+   "decisions": 664,
    "metrics": {
     "profit_factor": null,
     "profit_factor_inf": true,
@@ -277,7 +277,7 @@
     "avg_loss_usdt": 0.0,
     "fees_pct_of_gross": 55.61170475642455,
     "fees_usdt": 5.280420760746959,
-    "sortino": 0.543401934583799,
+    "sortino": 0.5429932079862286,
     "monthly_returns_pct": {
      "2026-11": 0.07996204663205386
     }
@@ -285,8 +285,8 @@
    "tf": "1h",
    "group": "v1",
    "badge": null,
-   "hold_same_window_pct": -2.846115866979204,
-   "excess_vs_hold_pct": 2.926077913611258
+   "hold_same_window_pct": -3.0940383935548543,
+   "excess_vs_hold_pct": 3.174000440186908
   },
   {
    "id": "hold_btc",
@@ -295,9 +295,9 @@
    "strategy": "HOLD",
    "params": {},
    "started": "2026-11-01 09:08:51",
-   "equity_usdt": 3988.9878730759688,
-   "equity_inr": 378395.3896399864,
-   "pnl_pct": -24.320922437684022,
+   "equity_usdt": 3988.422109802299,
+   "equity_inr": 378341.72133584606,
+   "pnl_pct": -24.33165609846022,
    "cash_usdt": 0.0,
    "fees_usdt": 5.2656599400599395,
    "realized_usdt": 0.0,
@@ -305,8 +305,8 @@
     "btc": 0.06729369474204223,
     "entry": 78248.93491499999,
     "stop": null,
-    "value_usdt": 3994.9783431014494,
-    "unrealized_pct": -24.131478512150682
+    "value_usdt": 3994.4117301917213,
+    "unrealized_pct": -24.142239042002167
    },
    "pending": null,
    "halted": false,
@@ -335,15 +335,15 @@
     "avg_loss_usdt": 0.0,
     "fees_pct_of_gross": null,
     "fees_usdt": 5.2656599400599395,
-    "sortino": -8.378356780876668,
+    "sortino": -8.376545378540268,
     "monthly_returns_pct": {
-     "2026-11": -24.320922437684022
+     "2026-11": -24.33165609846022
     }
    },
    "tf": "1h",
    "group": "v1",
    "badge": null,
-   "hold_same_window_pct": -2.846115866979204,
+   "hold_same_window_pct": -3.0940383935548543,
    "excess_vs_hold_pct": null
   },
   {
@@ -373,13 +373,13 @@
     "reason": "daily close 76088.0 vs 100d SMA 76997.0"
    },
    "last_action": {
-    "time": "2026-11-28 20:00:00",
+    "time": "2026-11-29 00:00:00",
     "action": "WAIT",
-    "price": 59342.67,
+    "price": 59373.34,
     "reason": "exit condition true but nothing to sell | daily close 59923.0 vs 100d SMA 77445.0",
     "plain": "In cash. Yesterday's close ($59,923) is below the 100-day average ($77,445); buys when a daily close is back above."
    },
-   "decisions": 166,
+   "decisions": 167,
    "metrics": {
     "profit_factor": 0.0,
     "profit_factor_inf": false,
@@ -390,7 +390,7 @@
     "avg_loss_usdt": -155.8453724086994,
     "fees_pct_of_gross": 7.14003520455848,
     "fees_usdt": 10.38586036807926,
-    "sortino": -3.508421169272279,
+    "sortino": -3.497963854895959,
     "monthly_returns_pct": {
      "2026-11": -2.9566983910510825
     }
@@ -398,8 +398,8 @@
    "tf": "4h",
    "group": "v2",
    "badge": "V2 · passed",
-   "hold_same_window_pct": -2.846115866979204,
-   "excess_vs_hold_pct": -0.1105825240718783
+   "hold_same_window_pct": -3.0940383935548543,
+   "excess_vs_hold_pct": 0.13734000250377187
   },
   {
    "id": "v2_bb_squeeze",
@@ -433,13 +433,13 @@
     "reason": "width 2.05% (squeeze <= 2.4%) upper 78513.0 mid 77716.0"
    },
    "last_action": {
-    "time": "2026-11-28 20:00:00",
+    "time": "2026-11-29 00:00:00",
     "action": "WAIT",
-    "price": 59342.67,
-    "reason": "exit condition true but nothing to sell | width 5.51% (squeeze <= 4.79%) upper 61922.0 mid 60262.0",
-    "plain": "Waiting for a quiet market, then a 4h close above the upper band ($61,922)."
+    "price": 59373.34,
+    "reason": "exit condition true but nothing to sell | width 4.85% (squeeze <= 4.8%) upper 61775.0 mid 60314.0",
+    "plain": "Waiting for a quiet market, then a 4h close above the upper band ($61,775)."
    },
-   "decisions": 166,
+   "decisions": 167,
    "metrics": {
     "profit_factor": 0.0,
     "profit_factor_inf": false,
@@ -450,7 +450,7 @@
     "avg_loss_usdt": -32.25445305160315,
     "fees_pct_of_gross": 13.090964299109686,
     "fees_usdt": 3.7336483599969656,
-    "sortino": -11.225083043739161,
+    "sortino": -11.191625195714307,
     "monthly_returns_pct": {
      "2026-11": -0.6119314803381681
     }
@@ -458,8 +458,8 @@
    "tf": "4h",
    "group": "v2",
    "badge": "V2 · passed",
-   "hold_same_window_pct": -2.846115866979204,
-   "excess_vs_hold_pct": 2.234184386641036
+   "hold_same_window_pct": -3.0940383935548543,
+   "excess_vs_hold_pct": 2.482106913216686
   },
   {
    "id": "v2_tsmom",
@@ -488,13 +488,13 @@
     "reason": "90d return -6.3%"
    },
    "last_action": {
-    "time": "2026-11-28 20:00:00",
+    "time": "2026-11-29 00:00:00",
     "action": "WAIT",
-    "price": 59342.67,
+    "price": 59373.34,
     "reason": "exit condition true but nothing to sell | 90d return -23.4%",
     "plain": "In cash. BTC is -23.4% over the last 90 days; buys when that turns positive."
    },
-   "decisions": 166,
+   "decisions": 167,
    "metrics": {
     "profit_factor": 0.0,
     "profit_factor_inf": false,
@@ -505,7 +505,7 @@
     "avg_loss_usdt": -927.6976414090441,
     "fees_pct_of_gross": 1.0470971309436563,
     "fees_usdt": 9.613235474185021,
-    "sortino": -14.976633483865358,
+    "sortino": -14.93199364244284,
     "monthly_returns_pct": {
      "2026-11": -17.600279567767842
     }
@@ -513,8 +513,8 @@
    "tf": "4h",
    "group": "v2",
    "badge": "V2 · passed",
-   "hold_same_window_pct": -2.846115866979204,
-   "excess_vs_hold_pct": -14.754163700788638
+   "hold_same_window_pct": -3.0940383935548543,
+   "excess_vs_hold_pct": -14.506241174212988
   },
   {
    "id": "v2_dca_weekly",
@@ -525,9 +525,9 @@
     "weeks": 52
    },
    "started": "2026-11-01 09:51:48",
-   "equity_usdt": 5211.63947859643,
-   "equity_inr": 494376.1209396574,
-   "pnl_pct": -1.1247762898335956,
+   "equity_usdt": 5211.590380904097,
+   "equity_inr": 494371.46353256266,
+   "pnl_pct": -1.1257077712480412,
    "cash_usdt": 4865.469784615384,
    "fees_usdt": 0.4050507646199954,
    "realized_usdt": 0.0,
@@ -535,8 +535,8 @@
     "btc": 0.005839836684623351,
     "entry": 69359.94728868343,
     "stop": null,
-    "value_usdt": 346.68955496872206,
-    "unrealized_pct": -14.408369209233761
+    "value_usdt": 346.6403835438376,
+    "unrealized_pct": -14.420508780166463
    },
    "pending": null,
    "halted": false,
@@ -565,16 +565,16 @@
     "avg_loss_usdt": 0.0,
     "fees_pct_of_gross": null,
     "fees_usdt": 0.4050507646199954,
-    "sortino": -7.325338907126201,
+    "sortino": -7.325989175303808,
     "monthly_returns_pct": {
-     "2026-11": -1.1247762898335956
+     "2026-11": -1.1257077712480412
     }
    },
    "tf": "1h",
    "group": "v2",
    "badge": "Benchmark",
-   "hold_same_window_pct": -2.846115866979204,
-   "excess_vs_hold_pct": 1.7213395771456086
+   "hold_same_window_pct": -3.0940383935548543,
+   "excess_vs_hold_pct": 1.968330622306813
   }
  ],
  "recent_trades": [
